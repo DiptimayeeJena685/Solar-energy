@@ -1,0 +1,138 @@
+[
+  {
+    "id": "blog-01",
+    "slug": "solar-payback-explained",
+    "title": "Solar payback, explained without the jargon",
+    "category": "Solar basics",
+    "date": "2026-11-18",
+    "readingTime": "7 min read",
+    "image": "/images/blog-solar.svg",
+    "excerpt": "Payback is more useful when you can see the assumptions behind it. Here is the simple model we use to start a conversation.",
+    "author": "Maya Chen",
+    "body": [
+      "A solar payback period is the amount of time it takes for estimated energy savings to equal the upfront system cost. It is a planning estimate, not a promise. The answer depends on your electricity tariff, how much energy you use while the sun is shining, system size, financing, and local rules.",
+      "The most useful first step is to separate what the system produces from what your property can use. A home with a strong daytime load can often use more of its own solar energy directly. A battery may improve evening resilience, but its cost and replacement assumptions should be shown separately.",
+      "When you compare quotes, ask each installer to show generation, degradation, tariff assumptions, operating costs, and the treatment of export credits. A transparent estimate is more valuable than a shorter headline payback number."
+    ],
+    "toc": ["What payback measures", "The assumptions that matter", "Questions to ask"]
+  },
+  {
+    "id": "blog-02",
+    "slug": "choosing-solar-for-your-roof",
+    "title": "How to choose a solar system for your roof",
+    "category": "Guides",
+    "date": "2026-10-29",
+    "readingTime": "6 min read",
+    "image": "/images/blog-roof.svg",
+    "excerpt": "Roof shape, shade, local weather, and your load profile all matter more than chasing a single maximum wattage number.",
+    "author": "Arjun Patel",
+    "body": [
+      "A productive roof is not always the largest roof. Orientation, shade, cable routes, structural condition, and access for maintenance shape the system that will work best over time. A good design starts with the building rather than a catalogue.",
+      "Ask for a shade review and an explanation of how the modules will be grouped. If part of the roof is shaded in the afternoon, module-level electronics or multiple MPPT inputs may keep that shade from affecting the whole array.",
+      "Finally, look at the loads you want to support. An EV charger, heat pump, or workshop can change the right system size and make daytime energy more valuable."
+    ],
+    "toc": ["Start with the roof", "Understand shade", "Match the system to your loads"]
+  },
+  {
+    "id": "blog-03",
+    "slug": "battery-storage-worth-it",
+    "title": "When is battery storage worth it?",
+    "category": "Storage",
+    "date": "2026-10-04",
+    "readingTime": "8 min read",
+    "image": "/images/blog-battery.svg",
+    "excerpt": "Batteries can improve resilience and solar self-use. The right case depends on your evening demand and your reason for installing one.",
+    "author": "Maya Chen",
+    "body": [
+      "Battery storage has two jobs: shifting energy to a later time and keeping selected loads running during an outage. Those jobs overlap, but they are not the same. A battery sized for backup may need a different power rating and circuit plan than one sized to reduce evening grid imports.",
+      "Look at your hourly demand, not only your monthly bill. A household that returns home after sunset may have a strong case for storage, while a business that operates mostly during solar hours may get more value from additional panels or controls.",
+      "Battery chemistry, usable capacity, round-trip efficiency, warranty throughput, and replacement planning should all be part of the conversation."
+    ],
+    "toc": ["Two jobs, one battery", "Read your load profile", "Compare the full lifecycle"]
+  },
+  {
+    "id": "blog-04",
+    "slug": "solar-on-cloudy-days",
+    "title": "What solar panels do on cloudy days",
+    "category": "Solar basics",
+    "date": "2026-09-16",
+    "readingTime": "5 min read",
+    "image": "/images/blog-cloud.svg",
+    "excerpt": "Solar modules use diffuse light as well as direct sun. Production changes with weather, but it does not simply switch off.",
+    "author": "Ishaan Rao",
+    "body": [
+      "Solar modules respond to light, not only a clear blue sky. Clouds reduce the intensity and change the shape of the production curve, but diffuse light still reaches the cells. The amount of energy produced depends on cloud thickness, time of day, temperature, and the array's orientation.",
+      "Modern monitoring makes these changes easier to understand. Comparing the day's production with a weather-normalized expectation can tell you whether a dip is ordinary or worth investigating.",
+      "The best design response is usually a sensible system size, not an oversized array. Pair solar with efficiency measures and, where it fits, storage or flexible loads."
+    ],
+    "toc": ["Light is the input", "Use monitoring", "Design for the whole year"]
+  },
+  {
+    "id": "blog-05",
+    "slug": "commercial-rooftop-playbook",
+    "title": "A practical playbook for commercial rooftops",
+    "category": "Commercial",
+    "date": "2026-08-23",
+    "readingTime": "9 min read",
+    "image": "/images/blog-commercial.svg",
+    "excerpt": "Commercial solar is an operations project as much as an electrical project. These checkpoints keep the work grounded in the building.",
+    "author": "Maya Chen",
+    "body": [
+      "The best commercial solar projects begin with an operating profile: when the facility is open, which loads dominate, how the roof is maintained, and what constraints the site team already manages.",
+      "From there, a survey can connect structural zones, access paths, fire routes, electrical capacity, and future roof plans. A slightly smaller system with a clean maintenance path often delivers more confidence than maximum coverage.",
+      "Make the monitoring plan part of the design. Facilities teams need alerts that lead to an action, not a dashboard full of noise."
+    ],
+    "toc": ["Begin with operations", "Protect access", "Make monitoring useful"]
+  },
+  {
+    "id": "blog-06",
+    "slug": "energy-efficiency-before-solar",
+    "title": "The energy efficiency steps to take before solar",
+    "category": "Efficiency",
+    "date": "2026-07-12",
+    "readingTime": "6 min read",
+    "image": "/images/blog-efficiency.svg",
+    "excerpt": "Efficiency can reduce the system size you need and help each solar kilowatt-hour do more useful work.",
+    "author": "Arjun Patel",
+    "body": [
+      "Solar is more powerful when it works with an efficient building. Check lighting schedules, cooling set points, standby loads, and poorly controlled equipment before finalizing the array size.",
+      "Efficiency does not mean waiting forever to install solar. It means identifying changes with a clear payback and coordinating them so the new system reflects the building you actually want to operate.",
+      "A monitor can help you see whether those changes stick. The data is most helpful when it is connected to a decision: an operating schedule, a maintenance task, or a planned upgrade."
+    ],
+    "toc": ["Find the avoidable load", "Coordinate upgrades", "Keep measuring"]
+  },
+  {
+    "id": "blog-07",
+    "slug": "designing-for-solar-maintenance",
+    "title": "Designing a solar system people can maintain",
+    "category": "Operations",
+    "date": "2026-06-08",
+    "readingTime": "7 min read",
+    "image": "/images/blog-maintenance.svg",
+    "excerpt": "Service access, clear labeling, and useful alerts are small design choices with a large effect over a system's life.",
+    "author": "Ishaan Rao",
+    "body": [
+      "Maintenance starts before the first module is installed. A serviceable design leaves clear access to inverters, isolates roof zones, documents cable routes, and considers how vegetation, dust, or salt may affect the site.",
+      "Monitoring should help a person decide what to do next. Alerts can be grouped by urgency, with enough context to distinguish a weather event from a performance issue.",
+      "The handover package matters too. Photos, single-line diagrams, serial numbers, warranty contacts, and a simple shutdown procedure make the system easier to own."
+    ],
+    "toc": ["Access is part of performance", "Make alerts actionable", "Handover for the future"]
+  },
+  {
+    "id": "blog-08",
+    "slug": "solar-and-ev-charging",
+    "title": "Solar and EV charging: a better match with a little planning",
+    "category": "EV charging",
+    "date": "2026-05-14",
+    "readingTime": "6 min read",
+    "image": "/images/blog-ev.svg",
+    "excerpt": "An EV can become a flexible clean-energy load when charging schedules follow the solar curve.",
+    "author": "Arjun Patel",
+    "body": [
+      "An EV charger is one of the clearest ways to use more of your own solar energy. The key is matching the charging window with the vehicle's schedule and the array's production.",
+      "Solar-aware charging can prioritize surplus production, while a backup plan can ensure the car still has the range you need. Workplace sites may need load management so multiple vehicles do not compete with the building.",
+      "The right charger is a part of an energy system, not an isolated appliance."
+    ],
+    "toc": ["Follow the solar curve", "Plan around mobility", "Balance shared charging"]
+  }
+]

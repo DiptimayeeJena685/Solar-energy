@@ -1,0 +1,20 @@
+.root {
+  position: relative;
+  isolation: isolate;
+}
+
+.root::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -16px;
+  width: 34px;
+  height: 1px;
+  background: var(--lime);
+  opacity: .7;
+}
+
+.center::after {
+  left: 50%;
+  transform: translateX(-50%);
+}

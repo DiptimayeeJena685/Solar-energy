@@ -1,0 +1,9 @@
+[
+  {"question":"How much does a solar installation cost?","answer":"Cost depends on system size, roof access, equipment, electrical work, and whether you include storage. SolarVista's examples are illustrative only; a site survey and a clear scope are needed for a project-specific quote."},
+  {"question":"How long do solar panels last?","answer":"Most modern modules are designed for decades of service and include a long performance warranty. Output gradually declines over time, so the warranty curve and product support matter as much as the headline power rating."},
+  {"question":"How much can I save on electricity?","answer":"Savings depend on how much energy you use, when you use it, your tariff, system output, and any export arrangement. Use the calculator as a planning conversation, not as a guaranteed financial result."},
+  {"question":"Do solar panels need maintenance?","answer":"They need less maintenance than many generating assets, but an owner should still plan visual checks, monitoring review, safe cleaning where appropriate, and periodic electrical inspection."},
+  {"question":"Is battery storage necessary?","answer":"No. Storage can increase evening self-use and provide backup for selected loads, but it is not the right fit for every property. Compare your hourly demand and resilience goals before adding it."},
+  {"question":"Do panels work when the weather is cloudy?","answer":"Yes. Panels use diffuse light, so cloudy conditions reduce output rather than stopping it completely. The amount varies with cloud cover, season, orientation, and local weather."},
+  {"question":"What does installation involve?","answer":"A typical project includes a site assessment, system design, approvals where required, structural and electrical preparation, installation, commissioning, and a handover with monitoring access and documentation."}
+]
